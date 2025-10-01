@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-g" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UX Case Study: Attendance Tracker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'accent': {
+                light: '#EE6C4D',
+                dark: '#F07F63'
+              },
+              'page-bg': {
+                light: '#FFFFFF',
+                dark: '#20201F'
+              },
+              'page-text': {
+                light: '#20201F',
+                dark: '#EAEAEA'
+              },
+              'page-subtext': {
+                light: '#555555',
+                dark: '#9E9E9E'
+              },
+              'bento-bg': {
+                light: '#f9fafb',
+                dark: '#2B2B2A'
+              },
+              'bento-border': {
+                light: '#e5e7eb',
+                dark: '#3C3C3B'
+              },
+              'inner-card-bg': {
+                light: '#f3f4f6',
+                dark: '#3C3C3B'
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+          }
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="antialiased">
+    <div id="root"></div>
+    <script>
+      // Avoids theme flash
+      if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark')
+      } else {
+        document.documentElement.classList.remove('dark')
+      }
+    </script>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
